@@ -6,6 +6,12 @@ This project displays Airbnb listings from a JSON dataset using JavaScript Fetch
 
 The page loads and displays the first 50 listings from the provided Airbnb dataset.
 
+## Deployment
+
+GitHub Pages:
+
+[View the deployed website](https://hedyhhuang.github.io/airbnb-listings/)
+
 ## Features
 
 Each listing displays:
